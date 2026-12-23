@@ -15,3 +15,6 @@ hs_err_pid*.log
 replay_pid*.log
 *.salive
 .kotlin/
+
+# 本克隆仓库需要归档预编译 APK
+!release/*.apk
