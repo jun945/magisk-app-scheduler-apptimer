@@ -9,3 +9,9 @@
 - 使用说明：见上游 `README.md` 与 `lsposed/README.md`
 
 安装：设备需 root + LSPosed，安装 APK 后在 LSPosed 中启用模块并勾选作用域「系统界面 `com.android.systemui`」，重启系统界面，再打开 App 配置计划。
+
+## 与上游的差异
+
+1. 新增 `release/` 存放已编译 APK 与 SHA256 校验文件；新增 `VERSION.md` 记录版本与构建环境。
+2. `.github/workflows/build.yml` 与 `build-lsposed-apk.yml` 的触发器改为仅 `workflow_dispatch`，避免 fork 的 push/tag 自动跑 CI 覆盖本仓库已发布的 Release 产物。
+3. 上游源码本身未做功能改动。

@@ -1,10 +1,7 @@
 name: Build Magisk Module
 
 on:
-  push:
-    branches: [ main ]
-    tags: [ 'v*' ]
-  pull_request:
+  # 本克隆仓库以预编译 APK 归档为主，关闭自动构建以免覆盖 Release 产物
   workflow_dispatch:
 
 permissions:

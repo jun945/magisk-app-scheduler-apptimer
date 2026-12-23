@@ -1,11 +1,7 @@
 name: Build LSPosed APK
 
 on:
-  push:
-    branches: [ lsposed ]
-    tags: [ 'lsposed-v*' ]
-  pull_request:
-    branches: [ lsposed ]
+  # 本克隆仓库以预编译 APK 归档为主，关闭自动构建以免覆盖 Release 产物
   workflow_dispatch:
 
 permissions:
